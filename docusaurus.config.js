@@ -15,7 +15,9 @@ export default {
   trailingSlash: true,
   onBrokenLinks: 'throw',
   onBrokenAnchors: 'throw',
-  markdown: { format: 'detect', hooks: { onBrokenMarkdownLinks: 'throw' } },
+  // Render ```mermaid fences as diagrams, matching GitHub's Markdown preview.
+  markdown: { format: 'detect', mermaid: true, hooks: { onBrokenMarkdownLinks: 'throw' } },
+  themes: ['@docusaurus/theme-mermaid'],
   presets: [['classic', {
     docs: {
       path: docs,

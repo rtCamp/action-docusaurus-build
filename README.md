@@ -148,6 +148,15 @@ for a working example.
   GitHub source links; local images, including reference-style images, are bundled.
 - Source links on PR builds use the head repository and branch, including forks.
 - Broken internal links/anchors and missing repository-file links fail the build.
+- Draw diagrams with [Mermaid](https://mermaid.js.org/) fenced code blocks, as
+  on GitHub:
+
+  ````md
+  ```mermaid
+  flowchart LR
+    Markdown --> Docusaurus --> Site
+  ```
+  ````
 
 ## Build output
 
